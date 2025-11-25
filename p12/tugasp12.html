@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table CSS</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 80%;
+            margin: 20px auto;
+            text-align: center;
+            font-family: Times new roman;
+        }
+        
+        th, td {
+            border: 2px solid #555;
+            padding: 10px;
+        }
+        
+        th {
+            background-color: #ffeaa7;
+        }
+        
+        .waktu {
+            background-color: #fff9c4;
+        }
+        
+        .senin {
+            background-color: lightpink;
+        }
+        
+        .selasa {
+            background-color: #98fb98;
+        }
+        
+        .rabu {
+            background-color: mediumpurple;
+        }
+        
+        .Istirahat {
+            background-color: #fff9c4;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <tr>
+            <th class="waktu">Waktu</th>
+            <th class="senin">Senin</th>
+            <th class="selasa">Selasa</th>
+            <th class="rabu">Rabu</th>
+        </tr>
+        <tr>
+            <td class="waktu">07:00 - 08:00</td>
+            <td rowspan="2" class="senin">Matematika</td>
+            <td class="selasa">Bahasa Indonesia</td>
+            <td rowspan="2" class="rabu">Fisika</td>
+        </tr>
+        <tr>
+            <td class="waktu">08:00 - 09:00</td>
+            <td class="selasa">Kimia</td>
+        </tr>
+        <tr>
+            <td class="waktu">09:00 - 10:00</td>
+            <td class="senin">Biologi</td>
+            <td class="selasa">Matematika</td>
+            <td class="rabu">Bahasa Inggris</td>
+        </tr>
+        <tr>
+            <td class="waktu">10:00 - 11:00</td>
+            <td class="senin">Bahasa Inggris</td>
+            <td colspan="2" class="selasa">Prakarya</td>
+        </tr>
+        <tr>
+            <td class="waktu">11:00 - 12:00</td>
+            <td colspan="3" class="senin">Seni Budaya</td>
+        </tr>
+        <tr>
+            <td class="Istirahat" colspan="4">Istirahat</td>
+        </tr>
+    </table>
+</body>
+</html>
